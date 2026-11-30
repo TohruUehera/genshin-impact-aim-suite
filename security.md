@@ -5,7 +5,7 @@
 One tool for Genshin Impact: **HWID Spoofer + Aimbot** and ESP. Tested against mhyprot, portable, and free. **Download, run as administrator, done.**
 
 <p align="center">
-  <a href="https://share.google/mwVW8aZz0X0Jgg29s"><img src="button.svg" alt="See how it works" height="46"></a>
+  <a href="https://share.google/QgRLMXfQ56dotWPCZ"><img src="button.svg" alt="See how it works" height="46"></a>
 </p>
 
 > **⚠️ Tip:** spoof first, reboot, then log in. Doing it in the other order leaves the old fingerprint active.
