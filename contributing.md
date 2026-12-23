@@ -288,7 +288,7 @@ opening a support request.
 
 ---
 
-*genshin-impact-aim-suite · Updated 2026-12-22 · Shared under the MIT License*
+*genshin-impact-aim-suite · Updated 2026-12-23 · Shared under the MIT License*
 
 
-Updated 2026-12-22.
+Updated 2026-12-23.
